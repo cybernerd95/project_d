@@ -1,0 +1,35 @@
+[INIT] Log file: C:\Users\AIML\Documents\MATLAB\Python_simulation\SSA_Results\SSA_log_20260727_162632.txt
+[INIT] Configuration loaded successfully
+[INIT] Analysis period: 27-Jul-2026 16:26:32 to 28-Jul-2026 16:26:32
+
+[CRED] Loading Space-Track credentials...
+[CRED] Credentials file found at: C:\Users\AIML\Documents\MATLAB\Python_simulation\credentials.txt
+[CRED] Credentials loaded from file
+[CRED] Credentials loaded successfully
+
+[TLE] Downloading latest TLE data from Space-Track.org...
+[getTLE] Starting TLE data download from Space-Track.org
+[getTLE] Username: 1ds23ec110@dsce.edu.in
+[getTLE] Python requests module loaded successfully
+[getTLE] Creating authenticated session...
+[getTLE] Authenticating with Space-Track.org...
+[getTLE] Login response code: 200
+[getTLE] Login response: OK
+========== LOGIN RESPONSE ==========
+""
+====================================
+========== SESSION COOKIES ==========
+  Python <a href="matlab:helpPopup('py.dict')" style="font-weight:bold">dict</a> with no properties.
+
+    {'chocolatechip': '46si8777261sua9undb6gv6emmp7ss4d'}
+
+====================================
+[getTLE] Authentication successful
+[getTLE] Querying TLE data...
+[getTLE] Query URL: https://www.space-track.org/basicspacedata/query/class/gp_latest/NORAD_CAT_ID/25544/format/json
+[getTLE] Timeout: 30 seconds
+========== QUERY RESPONSE ==========
+{"error":"Your Class Does Not Exist "}
+====================================
+[getTLE] Query response code: 400
+[ERROR] TLE retrieval failed: Failed to download TLE data: Failed to query TLE data (Status: 400)

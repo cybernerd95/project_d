@@ -1,0 +1,51 @@
+[INIT] Log file: C:\Users\AIML\Documents\MATLAB\Python_simulation\SSA_Results\SSA_log_20260727_163103.txt
+[INIT] Configuration loaded successfully
+[INIT] Analysis period: 27-Jul-2026 16:31:03 to 28-Jul-2026 16:31:03
+
+[CRED] Loading Space-Track credentials...
+[CRED] Credentials file found at: C:\Users\AIML\Documents\MATLAB\Python_simulation\credentials.txt
+[CRED] Credentials loaded from file
+[CRED] Credentials loaded successfully
+
+[TLE] Downloading latest TLE data from Space-Track.org...
+[getTLE] Starting TLE data download from Space-Track.org
+[getTLE] Username: 1ds23ec110@dsce.edu.in
+[getTLE] Python requests module loaded successfully
+[getTLE] Creating authenticated session...
+[getTLE] Authenticating with Space-Track.org...
+[getTLE] Login response code: 200
+[getTLE] Login response: OK
+========== LOGIN RESPONSE ==========
+""
+====================================
+========== SESSION COOKIES ==========
+  Python <a href="matlab:helpPopup('py.dict')" style="font-weight:bold">dict</a> with no properties.
+
+    {'chocolatechip': '1bk4sah6600c06e4qt15b984aecgu5gd'}
+
+====================================
+[getTLE] Authentication successful
+[getTLE] Querying TLE data...
+[getTLE] Query URL: https://www.space-track.org/basicspacedata/query/class/gp/NORAD_CAT_ID/25544/orderby/EPOCH desc/limit/1/format/json
+[getTLE] Timeout: 30 seconds
+========== QUERY RESPONSE ==========
+[{"CCSDS_OMM_VERS":"3.0","COMMENT":"GENERATED VIA SPACE-TRACK.ORG API","CREATION_DATE":"2026-07-26T18:23:03","ORIGINATOR":"18 SPCS","OBJECT_NAME":"ISS (ZARYA)","OBJECT_ID":"1998-067A","CENTER_NAME":"EARTH","REF_FRAME":"TEME","TIME_SYSTEM":"UTC","MEAN_ELEMENT_THEORY":"SGP4","EPOCH":"2026-07-26T09:51:36.701280","MEAN_MOTION":"15.49181604","ECCENTRICITY":"0.00069412","INCLINATION":"51.6317","RA_OF_ASC_NODE":"105.9876","ARG_OF_PERICENTER":"339.4731","MEAN_ANOMALY":"20.5977","EPHEMERIS_TYPE":"0","CLASSIFICATION_TYPE":"U","NORAD_CAT_ID":"25544","ELEMENT_SET_NO":"999","REV_AT_EPOCH":"57783","BSTAR":"0.00020165918000","MEAN_MOTION_DOT":"0.00010751","MEAN_MOTION_DDOT":"0.0000000000000","SEMIMAJOR_AXIS":"6797.256","PERIOD":"92.952","APOAPSIS":"423.839","PERIAPSIS":"414.403","OBJECT_TYPE":"PAYLOAD","RCS_SIZE":"LARGE","COUNTRY_CODE":"CIS","LAUNCH_DATE":"1998-11-20","SITE":"TTMTR","DECAY_DATE":null,"FILE":"5300829","GP_ID":"337350653","TLE_LINE0":"0 ISS (ZARYA)","TLE_LINE1":"1 25544U 98067A   26207.41084145  .00010751  00000-0  20166-3 0  9996","TLE_LINE2":"2 25544  51.6317 105.9876 0006941 339.4731  20.5977 15.49181604577830"}]
+====================================
+[getTLE] Query response code: 200
+[getTLE] Parsing TLE response...
+[getTLE] Response contains 1 satellite records
+[getTLE] Successfully parsed 1 satellites
+[getTLE] 
+[getTLE] ===== TLE DATA SUMMARY =====
+[getTLE] Total satellites: 1
+[getTLE] Sample satellites:
+[getTLE]   1. ISS (ZARYA) (NORAD ID: 25544)
+[getTLE] =============================
+[TLE] Successfully downloaded 1 satellite records
+
+[SAT] Available satellites: 1
+[SAT] Selected 1 satellites of interest
+
+[PROP] Creating satellite scenario...
+[loadSat] Loading 1 satellites into scenario...
+[ERROR] Orbit propagation failed: Undefined function 'orbitalElements' for input arguments of type 'double'.

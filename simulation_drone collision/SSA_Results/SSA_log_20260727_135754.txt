@@ -1,0 +1,20 @@
+[INIT] Log file: /MATLAB Drive/simulation_drone collision/SSA_Results/SSA_log_20260727_135754.txt
+[INIT] Configuration loaded successfully
+[INIT] Analysis period: 27-Jul-2026 08:27:54 to 28-Jul-2026 08:27:54
+
+[CRED] Checking Space-Track credentials...
+
+[CRED] No credentials file found at: /MATLAB Drive/simulation_drone collision/credentials.txt
+[CRED] INSTRUCTIONS TO SET UP CREDENTIALS:
+[CRED] 1. Create a free account at: https://www.space-track.org
+[CRED] 2. Navigate to the credentials directory: /MATLAB Drive/simulation_drone collision
+[CRED] 3. Create a file named "credentials.txt" with TWO lines:
+[CRED]    Line 1: Your Space-Track username (email)
+[CRED]    Line 2: Your Space-Track password
+[CRED] 4. Save the file and run this script again
+[CRED] 5. SECURITY NOTE: Never commit credentials.txt to version control
+
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('main', '/MATLAB Drive/simulation_drone collision/main.m', 75)" style="font-weight:bold">main</a> (<a href="matlab: opentoline('/MATLAB Drive/simulation_drone collision/main.m',75,0)">line 75</a>)
+Space-Track credentials invalid. Please run setupCredentials(config) to configure your credentials.
+} 
+[Warning: Function filter has the same name as a MATLAB built-in. We suggest you rename the function to avoid a potential name conflict.] 

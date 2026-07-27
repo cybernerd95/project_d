@@ -1,0 +1,13 @@
+[INIT] Log file: C:\Users\AIML\Documents\MATLAB\Python_simulation\SSA_Results\SSA_log_20260727_033915.txt
+[INIT] Configuration loaded successfully
+[INIT] Analysis period: 27-Jul-2026 16:09:15 to 28-Jul-2026 16:09:15
+
+[CRED] Loading Space-Track credentials...
+[CRED] Credentials file found at: C:\Users\AIML\Documents\MATLAB\Python_simulation\credentials.txt
+[CRED] Credentials loaded from file
+[CRED] Credentials loaded successfully
+
+[TLE] Downloading latest TLE data from Space-Track.org...
+[getTLE] Starting TLE data download from Space-Track.org
+[getTLE] Username: username = "1ds23ec110@dsce.edu.in";
+[ERROR] TLE retrieval failed: Python requests module not available: Python commands require a supported version of CPython.

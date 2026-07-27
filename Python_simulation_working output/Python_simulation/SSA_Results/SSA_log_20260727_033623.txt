@@ -1,0 +1,31 @@
+[INIT] Log file: C:\Users\AIML\Documents\MATLAB\Python_simulation\SSA_Results\SSA_log_20260727_033623.txt
+[INIT] Configuration loaded successfully
+[INIT] Analysis period: 27-Jul-2026 16:06:23 to 28-Jul-2026 16:06:23
+
+[CRED] Loading Space-Track credentials...
+
+[CRED] No credentials file found at: C:\Users\AIML\Documents\MATLAB\Python_simulation\credentials.txt
+[CRED] CREATE credentials.txt WITH:
+[CRED] Line 1: Your Space-Track username (email)
+[CRED] Line 2: Your Space-Track password
+[CRED] Save in: C:\Users\AIML\Documents\MATLAB\Python_simulation
+
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('main', 'C:\Users\AIML\Documents\MATLAB\Python_simulation\main.m', 64)" style="font-weight:bold">main</a> (<a href="matlab: opentoline('C:\Users\AIML\Documents\MATLAB\Python_simulation\main.m',64,0)">line 64</a>)
+Space-Track credentials invalid. Please create credentials.txt with:\nLine 1: your email\nLine 2: your password
+} 
+getTLE
+[getTLE] Starting TLE data download from Space-Track.org
+{Not enough input arguments.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('getTLE', 'C:\Users\AIML\Documents\MATLAB\Python_simulation\getTLE.m', 16)" style="font-weight:bold">getTLE</a> (<a href="matlab: opentoline('C:\Users\AIML\Documents\MATLAB\Python_simulation\getTLE.m',16,0)">line 16</a>)
+    fprintf('[getTLE] Username: %s\n', username);
+                                       ^^^^^^^^
+} 
+main
+
+================================================================================
+SPACE SITUATIONAL AWARENESS SYSTEM - Production Version 2.0
+================================================================================
+
+[INIT] Loading configuration...
+[CONFIG] Configuration object created successfully
